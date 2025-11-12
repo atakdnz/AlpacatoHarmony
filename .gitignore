@@ -1,0 +1,24 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+progress.json
+failed_chunks_progress.json
+output/
+*.log
+converted_data.json
+converted_data_failed.json
+dataset_cache.csv
+.vscode/
+.idea/
+nul
+
+# Temporary debug/error files
+missing_entries_chunk_*.txt
+failed_retry_chunk_*.txt
+parse_error_chunk_*.txt
+
+# Test directory
+ilkdeneme/
